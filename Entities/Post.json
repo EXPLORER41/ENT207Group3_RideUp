@@ -1,0 +1,71 @@
+{
+  "name": "Post",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Post title"
+    },
+    "content": {
+      "type": "string",
+      "description": "Post content/description"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Featured image URL"
+    },
+    "location": {
+      "type": "string",
+      "description": "Location of the ride/photo"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags for categorization"
+    },
+    "likes": {
+      "type": "number",
+      "default": 0,
+      "description": "Number of likes"
+    },
+    "ride_id": {
+      "type": "string",
+      "description": "Associated ride ID if any"
+    },
+    "route_highlights": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Key highlights of the route"
+    },
+    "comments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "user_email": {
+            "type": "string"
+          },
+          "user_name": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "timestamp": {
+            "type": "string"
+          }
+        }
+      },
+      "default": [],
+      "description": "Array of comments on the post"
+    }
+  },
+  "required": [
+    "title",
+    "content"
+  ]
+}

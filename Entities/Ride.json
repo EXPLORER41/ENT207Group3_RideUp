@@ -1,0 +1,87 @@
+{
+  "name": "Ride",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Name or title of the ride"
+    },
+    "distance": {
+      "type": "number",
+      "description": "Distance in kilometers"
+    },
+    "duration": {
+      "type": "number",
+      "description": "Duration in minutes"
+    },
+    "avg_speed": {
+      "type": "number",
+      "description": "Average speed in km/h"
+    },
+    "calories": {
+      "type": "number",
+      "description": "Calories burned"
+    },
+    "elevation": {
+      "type": "number",
+      "description": "Elevation gain in meters"
+    },
+    "route_data": {
+      "type": "object",
+      "description": "Route coordinates and map data",
+      "properties": {
+        "start_location": {
+          "type": "string"
+        },
+        "end_location": {
+          "type": "string"
+        },
+        "coordinates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "lat": {
+                "type": "number"
+              },
+              "lng": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ride_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the ride took place"
+    },
+    "weather": {
+      "type": "string",
+      "enum": [
+        "sunny",
+        "cloudy",
+        "rainy",
+        "windy"
+      ],
+      "description": "Weather conditions during ride"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "easy",
+        "moderate",
+        "challenging",
+        "extreme"
+      ],
+      "description": "Difficulty level of the ride"
+    }
+  },
+  "required": [
+    "title",
+    "distance",
+    "duration",
+    "ride_date"
+  ]
+}
