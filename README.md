@@ -66,23 +66,23 @@
 
 ```text
 RideUp/
-├── Components/                 # 可复用的 UI 组件与功能模块
-│   ├── events/                 # 活动相关组件 (Chi-Finder 联名, 活动卡片)
-│   ├── feed/                   # 社区信息流组件 (发帖, 状态统计)
-│   ├── leaderboard/            # 排行榜组件
-│   ├── profile/                # 用户个人资料 (徽章, 图表, 信息编辑)
-│   ├── rides/                  # 骑行记录相关 (卡片, 统计, 追踪弹窗)
-│   └── ui/                     # 基础 UI 组件 (动画按钮, 加载骨架屏)
-├── Entities/                   # 本地模拟数据 (JSON)
+├── Components/                 # Reusable UI components and functional modules
+│   ├── events/                 # Event-related components (Chi-Finder Collab, Event Cards)
+│   ├── feed/                   # Community feed components (Create Post, Feed Stats)
+│   ├── leaderboard/            # Leaderboard components (Weekly Rankings)
+│   ├── profile/                # User profile components (Badges, Charts, Info Editor)
+│   ├── rides/                  # Ride tracking components (Ride Cards, Stats, Tracking Dialog)
+│   └── ui/                     # Basic UI components (Animated Buttons, Skeleton Loaders)
+├── Entities/                   # Local simulation data (JSON files)
 │   ├── Event.json
 │   ├── Post.json
 │   └── Ride.json
-├── Pages/                      # 核心页面路由
-│   ├── AIChat.js               # AI 教练页面
-│   ├── Events.js               # 活动列表页
-│   ├── Feed.js                 # 社区主页
-│   ├── LiveRide.js             # 实时骑行追踪页
-│   ├── Profile.js              # 个人中心
-│   └── Rides.js                # 历史行程页
-├── Layout.js                   # 全局布局文件
-└── LICENSE                     # 开源协议
+├── Pages/                      # Core application routes/pages
+│   ├── AIChat.js               # AI Coach chat interface
+│   ├── Events.js               # Events listing page
+│   ├── Feed.js                 # Community feed main page
+│   ├── LiveRide.js             # Real-time ride tracking page
+│   ├── Profile.js              # User profile page
+│   └── Rides.js                # Ride history page
+├── Layout.js                   # Global layout configuration
+└── LICENSE                     # Open Source License
