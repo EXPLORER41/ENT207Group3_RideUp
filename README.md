@@ -2,7 +2,6 @@
 
 > **The Exclusive Riding Community for XJTLU Students** > *Connecting campus riders, gamifying the commute, and building a sustainable cycling ecosystem.*
 
-![RideUp Banner](“C:\Users\lenovo\Pictures\Screenshots\微信图片_20251123153119_1546_227.jpg") ## 📖 简介 (Introduction)
 
 **RideUp** 是一款专为 **西交利物浦大学 (XJTLU)** 学生量身打造的校园骑行社交应用。
 
